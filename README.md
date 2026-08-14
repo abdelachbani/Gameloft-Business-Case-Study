@@ -47,7 +47,3 @@ The project is modularly structured to separate analytical documentation from ra
 2. **Effective Divisional Structure:** Gameloft's decentralized studio model (operating across cities like Barcelona, Bucharest, and Kharkiv) allows for rapid, localized decision-making. However, it requires stringent management to prevent resource duplication.
 3. **Mastery of the Freemium Model:** Through products like *Asphalt 9: Legends*, Gameloft successfully navigates the maturity phase of the product lifecycle. The company's strategic use of in-app purchases, continuous content updates, and exclusive brand partnerships drives highly elastic and sustained consumer demand.
 4. **Cloud-Native Enterprise Architecture:** To sustain its global operations, our analysis strongly recommends **Microsoft Dynamics 365 Business Central**. Its cloud-native architecture, native BI capabilities, and seamless integration with the Microsoft ecosystem make it the optimal ERP for managing Gameloft's highly dispersed, data-driven studios.
-
----
-
-*Prepared for stakeholder review and portfolio demonstration.*
